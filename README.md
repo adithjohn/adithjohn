@@ -1,6 +1,6 @@
 # Hi, I'm Adith Antony John 👋
 
-I'm a CS/ECE student passionate about building things at the intersection of **AI, Embedded Systems, and IoT**.
+I'm a CS student passionate about building things at the intersection of **AI, Embedded Systems, and IoT**.
 
 ---
 
